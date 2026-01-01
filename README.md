@@ -1,11 +1,5 @@
 AETHERARCHON AI
 
-https://img.shields.io/badge/License-CAL--3.0-blue.svg
-https://img.shields.io/badge/python-3.9+-blue.svg
-https://img.shields.io/badge/docs-aetherarchon.ai-blue.svg
-https://img.shields.io/badge/build-passing-brightgreen.svg
-https://img.shields.io/badge/version-1.0.0-orange.svg
-https://img.shields.io/badge/conscious--AI-ethical-brightgreen.svg
 
 Conscious Strategic Intelligence System
 
